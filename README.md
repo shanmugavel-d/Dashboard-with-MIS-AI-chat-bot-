@@ -1,16 +1,16 @@
 # Sales Dashboard with Chatbot
 
-A Streamlit app that shows sales performance (MTS) from a CSV file and answers questions about it using a local Ollama model. It is designed to run on your own computer.
+A Streamlit app that shows sales performance (MTS) from database and answers questions about it using a local Ollama model. It is designed to run on your own computer.
 
 ## Features
 
-- **Dashboard:** filters (District, ASM, SR, Brand, Product), KPIs, target tracker, performance table, this year vs last year, growth chart, funnel, tree and Excel download
+- **Dashboard:** filters (District, SR, Brand, Product), KPIs, target tracker, performance table, this year vs last year, growth chart, funnel, tree and database
 - **Chatbot:** Total MTS grouped by one column, with table, chart and CSV download
 
 ## How it works
 
 ```
-Dashboard: CSV -> dashboard_logic.py -> main.py
+Dashboard: Data -> dashboard_logic.py -> main.py
 Chatbot:   Question -> Ollama -> csv_mcp_server.py -> cleaned CSV -> answer
 ```
 
